@@ -2,12 +2,6 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Attach to Unity",
-            "type": "vstuc",
-            "request": "attach",
-            "projectPath": "${workspaceFolder}/unitygame"
-        },
-        {
             "name": "Start FastAPI Authserver(Windows)",
             "type": "debugpy",
             "request": "launch",
@@ -20,8 +14,7 @@
                 "--port",
                 "8000"
             ],
-            "cwd": "${workspaceFolder}/authserver/master",
-            "python": "${workspaceFolder}/authserver/master/.venv/bin/python",
+            "cwd": "${workspaceFolder}/master",
             "jinja": true
         },
         {
@@ -37,8 +30,7 @@
                 "--port",
                 "8000"
             ],
-            "cwd": "${workspaceFolder}/authserver/master",
-            "python": "${workspaceFolder}/authserver/master/.venv/Scripts/python.exe",
+            "cwd": "${workspaceFolder}/master",
             "jinja": true
         }
     ]

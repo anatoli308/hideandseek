@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using Tolik.HideAndSeek.Runtime.Core;
 using Unity.Multiplayer;
+using UnityEngine;
 
 namespace Tolik.HideAndSeek.Runtime.AuthenticationManagement
 {
@@ -15,6 +16,9 @@ namespace Tolik.HideAndSeek.Runtime.AuthenticationManagement
         internal readonly AuthenticatingState m_Authenticating = new();
         internal readonly AuthenticatedState m_Authenticated = new();
         internal readonly SessionExpiredState m_SessionExpired = new();
+
+        [SerializeField]
+        internal string AuthenticationHost = "http://localhost:8000";
 
         void Awake()
         {
