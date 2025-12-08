@@ -24,7 +24,7 @@ services:
 
   # Build target für das game server image (nicht automatisch gestartet)
   gameserver-template:
-    build: ./gameserver
+    build: ./docker
     image: unity_server:latest
     container_name: unity_server_template
     # nicht starten, nur zum Bauen verfügbar
