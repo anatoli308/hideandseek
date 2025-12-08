@@ -100,9 +100,9 @@ ServerData
 [Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
 
 # Ignore Package cache, but keep manifest.json & packages-lock.json
-/Packages/*
-!/Packages/manifest.json
-!/Packages/packages-lock.json
+/unitygame/Packages/*
+!/unitygame/Packages/manifest.json
+!/unitygame/Packages/packages-lock.json
 
 __pycache__
 .venv
