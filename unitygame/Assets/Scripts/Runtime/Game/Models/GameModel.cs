@@ -1,7 +1,7 @@
 using Unity.Netcode;
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     /// <summary>
     /// Main model of the <see cref="GameApplication"></see>

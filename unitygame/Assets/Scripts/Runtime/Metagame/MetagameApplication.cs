@@ -1,7 +1,7 @@
 using System;
 using Unity.Netcode;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     /// <summary>
     /// The application that manages the Metagame

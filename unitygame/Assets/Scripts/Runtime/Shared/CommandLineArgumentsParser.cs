@@ -2,7 +2,7 @@ using System;
 using System.Linq;
 using UnityEngine.DedicatedServer;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     internal class CommandLineArgumentsParser
     {

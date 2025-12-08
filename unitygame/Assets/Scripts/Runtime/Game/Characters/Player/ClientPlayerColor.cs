@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using Unity.Netcode;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     class ClientPlayerColor : NetworkBehaviour
     {

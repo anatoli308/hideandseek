@@ -1,6 +1,6 @@
 {
     "name": "com.tolikwebsolutions.hideandseek.editor",
-    "rootNamespace": "Tolik.HideAndSeek.Editor",
+    "rootNamespace": "Tolik.SoF2Remake.Editor",
     "references": [
         "Unity.Netcode.Runtime",
         "Unity.Networking.Transport",

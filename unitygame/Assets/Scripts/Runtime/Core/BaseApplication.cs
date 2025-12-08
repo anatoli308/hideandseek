@@ -1,4 +1,4 @@
-﻿namespace Tolik.HideAndSeek.Runtime
+﻿namespace Tolik.SoF2Remake.Runtime
 {
     /// <summary>
     /// Extension of the BaseApplication class to handle different types of Model View Controllers.

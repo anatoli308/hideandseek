@@ -1,6 +1,6 @@
 using Unity.Netcode;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     internal interface ICharacter
     {

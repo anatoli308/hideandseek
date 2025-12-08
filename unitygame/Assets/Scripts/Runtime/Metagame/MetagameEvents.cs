@@ -1,4 +1,4 @@
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     /// <summary>
     /// Called when the user clicks the "Register" button on the login view to switch to the registration view

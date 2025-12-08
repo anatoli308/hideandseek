@@ -1,6 +1,6 @@
 using Unity.Netcode;
 
-namespace Tolik.HideAndSeek.Runtime.ConnectionManagement
+namespace Tolik.SoF2Remake.Runtime.ConnectionManagement
 {
     /// <summary>
     /// Base class representing a connection state.

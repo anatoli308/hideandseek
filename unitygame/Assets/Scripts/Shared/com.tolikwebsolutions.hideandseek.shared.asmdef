@@ -1,6 +1,6 @@
 {
     "name": "com.tolikwebsolutions.hideandseek.shared",
-    "rootNamespace": "Tolik.HideAndSeek.Shared",
+    "rootNamespace": "Tolik.SoF2Remake.Shared",
     "references": [],
     "includePlatforms": [],
     "excludePlatforms": [],

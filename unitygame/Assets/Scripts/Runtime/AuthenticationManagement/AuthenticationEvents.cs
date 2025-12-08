@@ -1,4 +1,4 @@
-namespace Tolik.HideAndSeek.Runtime.AuthenticationManagement
+namespace Tolik.SoF2Remake.Runtime.AuthenticationManagement
 {
     public enum AuthenticationStatus
     {

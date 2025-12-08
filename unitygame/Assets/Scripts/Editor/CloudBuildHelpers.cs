@@ -1,6 +1,6 @@
 using System.IO;
 
-namespace Tolik.HideAndSeek.Editor
+namespace Tolik.SoF2Remake.Editor
 {
     ///<summary>
     ///A set of methods invoked by Unity Cloud Build during the build process

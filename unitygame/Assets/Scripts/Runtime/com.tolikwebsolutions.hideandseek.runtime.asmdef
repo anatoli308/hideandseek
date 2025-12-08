@@ -1,6 +1,6 @@
 {
     "name": "com.tolikwebsolutions.hideandseek.runtime",
-    "rootNamespace": "Tolik.HideAndSeek.Runtime",
+    "rootNamespace": "Tolik.SoF2Remake.Runtime",
     "references": [
         "Unity.Netcode.Runtime",
         "Unity.Services.Core",

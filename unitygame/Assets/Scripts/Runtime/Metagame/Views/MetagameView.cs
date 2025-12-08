@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     /// <summary>
     /// Main view of the <see cref="MetagameApplication"></see>

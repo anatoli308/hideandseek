@@ -5,7 +5,7 @@ using UnityEditor;
 #endif
 using UnityEngine.UIElements;
 
-namespace Tolik.HideAndSeek.Shared
+namespace Tolik.SoF2Remake.Shared
 {
     /// <summary>
     /// An utility class for common UIElements setup method

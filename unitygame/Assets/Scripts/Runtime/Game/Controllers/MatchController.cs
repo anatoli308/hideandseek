@@ -1,6 +1,6 @@
 using System;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     internal class MatchController : Controller<GameApplication>
     {

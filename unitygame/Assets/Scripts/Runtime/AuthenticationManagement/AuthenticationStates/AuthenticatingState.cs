@@ -4,7 +4,7 @@ using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.Networking;
 
-namespace Tolik.HideAndSeek.Runtime.AuthenticationManagement
+namespace Tolik.SoF2Remake.Runtime.AuthenticationManagement
 {
     /// <summary>
     /// Authentication state corresponding to when the user is attempting to authenticate.

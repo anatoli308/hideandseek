@@ -4,7 +4,7 @@ using Unity.Multiplayer;
 using Unity.Netcode;
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime.ConnectionManagement
+namespace Tolik.SoF2Remake.Runtime.ConnectionManagement
 {
     [Serializable]
     public class ConnectionPayload

@@ -1,9 +1,9 @@
 using System.Collections.Generic;
-using Tolik.HideAndSeek.Runtime.Core;
+using Tolik.SoF2Remake.Runtime.Core;
 using Unity.Multiplayer;
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime.AuthenticationManagement
+namespace Tolik.SoF2Remake.Runtime.AuthenticationManagement
 {
     [MultiplayerRoleRestricted]
     /// <summary>

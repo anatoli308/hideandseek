@@ -1,9 +1,9 @@
 using System.IO;
 using System.Threading.Tasks;
-using Tolik.HideAndSeek.Runtime.SimpleJSON;
+using Tolik.SoF2Remake.Runtime.SimpleJSON;
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     /// <summary>
     /// Utility class for JSON files

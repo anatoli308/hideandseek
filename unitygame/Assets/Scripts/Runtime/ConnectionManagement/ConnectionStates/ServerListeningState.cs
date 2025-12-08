@@ -1,8 +1,8 @@
-using Tolik.HideAndSeek.Runtime.ApplicationLifecycle;
+using Tolik.SoF2Remake.Runtime.ApplicationLifecycle;
 using Unity.Netcode;
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime.ConnectionManagement
+namespace Tolik.SoF2Remake.Runtime.ConnectionManagement
 {
     /// <summary>
     /// Connection state corresponding to a listening server. Handles incoming client connections. When shutting down or

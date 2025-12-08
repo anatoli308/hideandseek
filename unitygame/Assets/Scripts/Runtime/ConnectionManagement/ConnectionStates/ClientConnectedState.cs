@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime.ConnectionManagement
+namespace Tolik.SoF2Remake.Runtime.ConnectionManagement
 {
     /// <summary>
     /// Connection state corresponding to a connected client. When being disconnected, transitions to the Offline state.

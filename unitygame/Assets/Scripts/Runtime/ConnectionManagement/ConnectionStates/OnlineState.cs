@@ -1,4 +1,4 @@
-namespace Tolik.HideAndSeek.Runtime.ConnectionManagement
+namespace Tolik.SoF2Remake.Runtime.ConnectionManagement
 {
     /// <summary>
     /// Base class representing an online connection state.

@@ -1,4 +1,4 @@
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     /* * * * *
      * A simple JSON Parser / builder

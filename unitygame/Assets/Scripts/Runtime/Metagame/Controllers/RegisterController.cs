@@ -1,12 +1,12 @@
 using System;
 using System.Collections;
 using System.Text;
-using Tolik.HideAndSeek.Runtime.ApplicationLifecycle;
-using Tolik.HideAndSeek.Runtime.ConnectionManagement;
+using Tolik.SoF2Remake.Runtime.ApplicationLifecycle;
+using Tolik.SoF2Remake.Runtime.ConnectionManagement;
 using UnityEngine;
 using UnityEngine.Networking;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     internal class RegisterController : Controller<MetagameApplication>
     {

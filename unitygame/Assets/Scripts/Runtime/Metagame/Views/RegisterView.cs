@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     [RequireComponent(typeof(UIDocument))]
     internal class RegisterView : View<MetagameApplication>

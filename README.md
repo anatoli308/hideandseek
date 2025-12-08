@@ -4,7 +4,7 @@
 
 - authsever requires a running docker daemon and mongodb server
 
-2D Unity Game with a dedicated server and client setup.
+3D Unity Game with a dedicated server and client setup.
 
 
 

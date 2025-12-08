@@ -1,6 +1,6 @@
 using System;
 
-namespace Tolik.HideAndSeek.Runtime.Core
+namespace Tolik.SoF2Remake.Runtime.Core
 {
     /// <summary>
     /// Generic base class for states used by a manager class.

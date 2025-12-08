@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     public class AppEvent { }
 

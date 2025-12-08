@@ -8,7 +8,7 @@ using System.Text;
 
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     public class ProfileManager
     {

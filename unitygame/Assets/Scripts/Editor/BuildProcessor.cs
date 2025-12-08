@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
-using Tolik.HideAndSeek.Runtime;
+using Tolik.SoF2Remake.Runtime;
 using Unity.Multiplayer;
 using Unity.Multiplayer.Editor;
 using UnityEditor;
@@ -8,7 +8,7 @@ using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Editor
+namespace Tolik.SoF2Remake.Editor
 {
     ///<summary>
     ///Performs additional operations before/after the build is done

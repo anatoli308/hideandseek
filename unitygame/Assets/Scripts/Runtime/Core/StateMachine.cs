@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime.Core
+namespace Tolik.SoF2Remake.Runtime.Core
 {
     /// <summary>
     /// Generic state machine base class. Managers can inherit from this to get a common

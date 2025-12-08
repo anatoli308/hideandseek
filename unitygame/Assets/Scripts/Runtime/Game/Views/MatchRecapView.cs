@@ -1,6 +1,6 @@
 using UnityEngine.UIElements;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     internal class MatchRecapView : View<GameApplication>
     {

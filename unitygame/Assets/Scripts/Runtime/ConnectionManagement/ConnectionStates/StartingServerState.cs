@@ -2,7 +2,7 @@ using System;
 using Unity.Netcode.Transports.UTP;
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime.ConnectionManagement
+namespace Tolik.SoF2Remake.Runtime.ConnectionManagement
 {
     /// <summary>
     /// Connection state corresponding to a server starting up. Starts the server when entering the state. If successful,

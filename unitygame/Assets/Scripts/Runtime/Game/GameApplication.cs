@@ -1,6 +1,6 @@
 using Unity.Netcode;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     /// <summary>
     /// Manages the flow of the Game part of the application

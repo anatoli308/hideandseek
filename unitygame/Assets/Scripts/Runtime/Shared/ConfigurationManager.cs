@@ -1,9 +1,9 @@
 using System.IO;
 using System.Linq;
-using Tolik.HideAndSeek.Runtime.SimpleJSON;
+using Tolik.SoF2Remake.Runtime.SimpleJSON;
 using UnityEngine;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     /// <summary>
     /// A configuration Manager for easily accessing dynamic configurations that alter the behaviour of the app

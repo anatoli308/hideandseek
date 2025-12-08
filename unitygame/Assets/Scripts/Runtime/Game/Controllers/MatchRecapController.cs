@@ -1,6 +1,6 @@
-using Tolik.HideAndSeek.Runtime.ApplicationLifecycle;
+using Tolik.SoF2Remake.Runtime.ApplicationLifecycle;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     internal class MatchRecapController : Controller<GameApplication>
     {

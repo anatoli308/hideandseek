@@ -1,4 +1,4 @@
-namespace Tolik.HideAndSeek.Runtime.AuthenticationManagement
+namespace Tolik.SoF2Remake.Runtime.AuthenticationManagement
 {
     /// <summary>
     /// Authentication state corresponding to when the user is successfully authenticated.

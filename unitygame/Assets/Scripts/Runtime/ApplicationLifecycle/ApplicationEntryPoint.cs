@@ -1,14 +1,14 @@
 using System;
 using System.Collections;
-using Tolik.HideAndSeek.Runtime.AuthenticationManagement;
-using Tolik.HideAndSeek.Runtime.ConnectionManagement;
+using Tolik.SoF2Remake.Runtime.AuthenticationManagement;
+using Tolik.SoF2Remake.Runtime.ConnectionManagement;
 using Unity.Multiplayer;
 using Unity.Netcode;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using ConnectionEvent = Tolik.HideAndSeek.Runtime.ConnectionManagement.ConnectionEvent;
+using ConnectionEvent = Tolik.SoF2Remake.Runtime.ConnectionManagement.ConnectionEvent;
 
-namespace Tolik.HideAndSeek.Runtime.ApplicationLifecycle
+namespace Tolik.SoF2Remake.Runtime.ApplicationLifecycle
 {
     /// <summary>
     /// This is the application's entry point, where the configuration is read and the application is initialized

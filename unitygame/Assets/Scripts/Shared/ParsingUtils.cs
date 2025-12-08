@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace Tolik.HideAndSeek.Runtime
+namespace Tolik.SoF2Remake.Runtime
 {
     public static class ParsingUtils
     {

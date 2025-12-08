@@ -1,5 +1,5 @@
-using Tolik.HideAndSeek.Runtime.Core;
-namespace Tolik.HideAndSeek.Runtime.AuthenticationManagement
+using Tolik.SoF2Remake.Runtime.Core;
+namespace Tolik.SoF2Remake.Runtime.AuthenticationManagement
 {
     /// <summary>
     /// Base class representing an authentication state.
