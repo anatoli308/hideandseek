@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using Tolik.HideAndSeek.Runtime.AuthenticationManagement;
 using Tolik.HideAndSeek.Runtime.ConnectionManagement;
 using Unity.Multiplayer;
 using Unity.Netcode;
@@ -50,7 +51,11 @@ namespace Tolik.HideAndSeek.Runtime.ApplicationLifecycle
         public ConnectionManager ConnectionManager => m_ConnectionManager;
 
         [SerializeField]
-        internal int MinPlayers = 2;
+        AuthenticationManager m_AuthenticationManager;
+        public AuthenticationManager AuthenticationManager => m_AuthenticationManager;
+
+        [SerializeField]
+        internal int MinPlayers = 1;
         [SerializeField]
         internal int MaxPlayers = 2;
         [SerializeField]

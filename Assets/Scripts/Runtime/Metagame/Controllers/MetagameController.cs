@@ -4,13 +4,15 @@ namespace Tolik.HideAndSeek.Runtime
 {
     /// <summary>
     /// Main controller of the <see cref="MetagameApplication"></see>
+    /// Globaler Controller für die Metagame-Anwendung. Verwaltet allgemeine Metagame-Ereignisse
+    /// und koordiniert die Interaktionen zwischen verschiedenen Metagame-Komponenten.
     /// </summary>
     public class MetagameController : Controller<MetagameApplication>
     {
         void Awake()
         {
-            AddListener<PlayerSignedIn>(OnPlayerSignedIn);
-            AddListener<MatchEnteredEvent>(OnMatchEntered);
+            //AddListener<PlayerSignedIn>(OnPlayerSignedIn);
+            //AddListener<MatchEnteredEvent>(OnMatchEntered);
         }
 
         void OnDestroy()
@@ -20,11 +22,9 @@ namespace Tolik.HideAndSeek.Runtime
 
         internal override void RemoveListeners()
         {
-            RemoveListener<PlayerSignedIn>(OnPlayerSignedIn);
-            RemoveListener<MatchEnteredEvent>(OnMatchEntered);
         }
 
-        void OnPlayerSignedIn(PlayerSignedIn evt)
+        /*void OnPlayerSignedIn(PlayerSignedIn evt)
         {
             if (evt.Success)
             {
@@ -47,6 +47,6 @@ namespace Tolik.HideAndSeek.Runtime
             {
                 App.View.transform.GetChild(i).gameObject.SetActive(false);
             }
-        }
+        }*/
     }
 }

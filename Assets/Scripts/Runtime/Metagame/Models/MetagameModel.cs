@@ -7,9 +7,9 @@ namespace Tolik.HideAndSeek.Runtime
     /// </summary>
     public class MetagameModel : Model<MetagameApplication>
     {
-        internal ClientConnectingModel ClientConnecting => m_ClientConnectingModel;
+        /*internal ClientConnectingModel ClientConnecting => m_ClientConnectingModel;
 
         [SerializeField]
-        ClientConnectingModel m_ClientConnectingModel;
+        ClientConnectingModel m_ClientConnectingModel;*/
     }
 }
