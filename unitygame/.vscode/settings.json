@@ -1,4 +1,6 @@
 {
+    "git.autoRepositoryDetection": true,
+    "git.detectSubmodules": true,
     "files.exclude": {
         "**/.DS_Store": true,
         "**/.git": true,
