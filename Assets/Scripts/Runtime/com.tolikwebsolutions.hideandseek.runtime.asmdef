@@ -1,0 +1,25 @@
+{
+    "name": "com.tolikwebsolutions.hideandseek.runtime",
+    "rootNamespace": "Tolik.HideAndSeek.Runtime",
+    "references": [
+        "Unity.Netcode.Runtime",
+        "Unity.Services.Core",
+        "Unity.Services.Authentication",
+        "Unity.Services.Core.Environments",
+        "Unity.Networking.Transport",
+        "Unity.InputSystem",
+        "com.tolikwebsolutions.hideandseek.shared",
+        "Unity.Cinemachine",
+        "Unity.DedicatedServer.MultiplayerRoles",
+        "Unity.Multiplayer.Samples.Utilities"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

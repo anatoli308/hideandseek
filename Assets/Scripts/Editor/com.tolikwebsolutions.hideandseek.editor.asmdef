@@ -1,0 +1,25 @@
+{
+    "name": "com.tolikwebsolutions.hideandseek.editor",
+    "rootNamespace": "Tolik.HideAndSeek.Editor",
+    "references": [
+        "Unity.Netcode.Runtime",
+        "Unity.Networking.Transport",
+        "Unity.DedicatedServer.MultiplayerRoles",
+        "Unity.DedicatedServer.MultiplayerRoles.Editor",
+        "Unity.Burst",
+        "com.tolikwebsolutions.hideandseek.shared",
+        "com.tolikwebsolutions.hideandseek.runtime",
+        "Unity.EditorCoroutines.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
