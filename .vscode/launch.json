@@ -8,7 +8,7 @@
             "projectPath": "${workspaceFolder}/unitygame"
         },
         {
-            "name": "Start FastAPI Authserver",
+            "name": "Start FastAPI Authserver(Windows)",
             "type": "debugpy",
             "request": "launch",
             "module": "uvicorn",
@@ -21,6 +21,24 @@
                 "8000"
             ],
             "cwd": "${workspaceFolder}/authserver/master",
+            "python": "${workspaceFolder}/authserver/master/.venv/bin/python",
+            "jinja": true
+        },
+        {
+            "name": "Start FastAPI Authserver(Linux)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": [
+                "app:app",
+                "--reload",
+                "--host",
+                "127.0.0.1",
+                "--port",
+                "8000"
+            ],
+            "cwd": "${workspaceFolder}/authserver/master",
+            "python": "${workspaceFolder}/authserver/master/.venv/Scripts/python.exe",
             "jinja": true
         }
     ]
