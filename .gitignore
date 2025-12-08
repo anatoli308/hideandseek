@@ -103,6 +103,7 @@ ServerData
 /unitygame/Packages/*
 !/unitygame/Packages/manifest.json
 !/unitygame/Packages/packages-lock.json
+unitygame/.vscode
 
 __pycache__
 .venv
