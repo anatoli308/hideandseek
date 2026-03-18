@@ -7,6 +7,8 @@
 3D Unity Game with a dedicated server and client setup.
 
 
+Sample setup
+
 
 # Run authserver
 
